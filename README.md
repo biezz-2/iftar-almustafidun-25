@@ -1,6 +1,6 @@
 # Iftar Almustafidun 25
 
-Iftar Almustafidun 25 is a community-driven project aiming to provide meals for those in need during the holy month of Ramadan. This initiative gathers volunteers and resources to ensure that underprivileged families receive a nutritious meal every evening at sunset. The project encourages participation from the community, allowing individuals and organizations to contribute through donations, volunteering, or providing resources.
+Iftar Almustafidun 25 is a community-driven project aiming to provide meals for those in need during the holy month of Ramadan. This initiative gathers volunteers and resources to ensure that underprivileged families receive a nutritious meal every evening at sunset. The project encourages participation from the community, allowing individuals and organizations to contribute through donations, volunteering, or providing resources. 
 
 ## Goals
 - To ensure no one goes hungry during Ramadan.
